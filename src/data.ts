@@ -2,7 +2,7 @@ import { WeddingData } from "./types";
 import groomImg from "./assets/images/groom_shofa_1783881529253.jpg";
 import brideImg from "./assets/images/bride_mila_1783881512602.jpg";
 
-import backgroundMusicUrl from "./assets/musik.mp3";
+import backgroundMusicUrl from "./assets/music.mp3";
 
 export const weddingData: WeddingData = {
   groom: {
@@ -49,5 +49,5 @@ export const weddingData: WeddingData = {
 };
 
 // Selection of beautiful instrumental background music
-// Points to local assets/musik.mp3 (to be manually replaced by user)
+// Points to local assets/music.mp3 (to be manually replaced by user)
 export { backgroundMusicUrl };
