@@ -1,0 +1,41 @@
+@import url('https://fonts.googleapis.com/css2?family=Great+Vibes&family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Playfair Display", Georgia, serif;
+  --font-cursive: "Great Vibes", cursive;
+  --font-sans: "Inter", sans-serif;
+  
+  --color-gold-50: #fdfaf5;
+  --color-gold-100: #f5edd7;
+  --color-gold-200: #e8d7ac;
+  --color-gold-300: #d6b877;
+  --color-gold-400: #c29948;
+  --color-gold-500: #b07e2f;
+  --color-gold-600: #936323;
+  --color-gold-700: #754a1b;
+  --color-gold-800: #583516;
+  --color-gold-900: #3c2210;
+
+  --animate-spin-slow: spin 10s linear infinite;
+  --animate-shine: shine 2s ease-out infinite;
+
+  @keyframes shine {
+    0% {
+      transform: skewX(-12deg) translateX(-100%);
+    }
+    100% {
+      transform: skewX(-12deg) translateX(250%);
+    }
+  }
+}
+
+@layer utilities {
+  .no-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
+  .no-scrollbar {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+}

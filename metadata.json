@@ -1,0 +1,6 @@
+{
+  "name": "Undangan Pernikahan Shofa & Mila",
+  "description": "Undangan digital pernikahan elegan dan interaktif Shofa dan Mila dengan hitung mundur, peta lokasi, pemutar musik otomatis, dan fitur auto-scroll.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
